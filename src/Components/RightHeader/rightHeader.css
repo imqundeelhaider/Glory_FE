@@ -1,0 +1,30 @@
+.right-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.right-header .searchbar {
+  width: 200px;
+  height: 40px;
+
+  border-radius: 15px;
+  border: 2px 0px 0px 0px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+  padding: 10px;
+}
+.right-header .searchbar input {
+  background: #ffffff;
+  border: 0;
+  outline: 0;
+  width: 150px;
+}
+.right-header .settings-icon,
+.right-header .chat-icon {
+  font-size: 24px;
+  color: #ffffff;
+  padding-bottom: 9px;
+}

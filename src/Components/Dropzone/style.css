@@ -1,0 +1,55 @@
+/* Styling for the selected images container */
+.selected-images-container {
+  background-color: #ffffff; /* White background for the images container */
+  border: 2px solid #007bff; /* Blue border */
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap; /* Wrap images to next line if needed */
+  gap: 15px; /* Add spacing between the images */
+}
+
+/* Styling for individual image containers */
+.image-container {
+  position: relative;
+  min-width: 120px; /* Set a minimum width for each image container */
+  max-width: 150px; /* Maximum width for uniform layout */
+  height: 150px; /* Set a fixed height for uniformity */
+  overflow: hidden; /* Ensure images don't overflow the container */
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional: add shadow for better visual effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image styling to ensure uniform size while keeping the aspect ratio */
+.img-thumbnail {
+  width: 100%; /* Image will take the full width of the container */
+  height: 100%; /* Image will take the full height of the container */
+  object-fit: cover; /* Ensure the image covers the area of the container without distortion */
+  border-radius: 8px;
+}
+
+/* Add cross button styling */
+.btn-remove-image {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(19, 18, 18, 0.7); /* Slight white background */
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-remove-image:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}

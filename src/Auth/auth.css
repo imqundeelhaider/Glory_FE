@@ -1,0 +1,225 @@
+.bg {
+  /* background: url("../Assets/Images/bg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 1.5rem 0;
+}
+
+.bg.full-height {
+  height: 100vh;
+}
+
+.bg .logo {
+  height: 80px;
+}
+
+.bg .screen {
+  background: #f6fbf9;
+  width: 450px;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.bg .screen .title {
+  font-family: "Poppins";
+  font-size: 25px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 35px;
+  text-align: center;
+  color: #212B27;
+}
+
+.bg .screen .title span {
+  color: #49a8d8;
+}
+
+.bg .screen .description {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.92px;
+  text-align: center;
+  color: #212B27;
+}
+
+.bg .screen form input:focus {
+  outline: 0;
+  border: 0;
+}
+
+.bg .screen .submit-btn {
+  margin: 0 auto;
+  background: #000000;
+
+  border: none;
+  font-family: "Poppins";
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  color: #ffffff;
+  width: 300px;
+}
+
+.desp {
+  font-family: "Poppins";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 27.92px;
+  text-align: center;
+  color: #32403b;
+  margin-bottom: 0;
+}
+
+.bg .screen .link {
+  color: #000000;
+}
+
+.bg .screen .icon {
+  color: #000000;
+  text-align: center;
+  font-size: 80px;
+}
+
+.resend-btn {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "Poppins";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 27.92px;
+  text-align: center;
+  color: #32403b;
+}
+
+.resend-btn:hover{
+  text-decoration: underline;
+}
+
+
+/* Subscription */
+.bg .title {
+  font-family: "Poppins";
+  font-size: 40px;
+  font-weight: 700;
+
+  text-align: center;
+  color: #ffffff;
+}
+
+.bg .description {
+  font-family: "Poppins";
+  font-size: 28px;
+  font-weight: 500;
+
+  text-align: center;
+  color: #ffffff;
+}
+
+.bg .card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 30px 50px;
+  background: #f6fbf9;
+}
+
+.bg .card .title {
+  font-family: "Poppins";
+  font-size: 40px;
+  font-weight: 600;
+
+  text-align: center;
+  color: #2A2A2A;
+}
+
+.bg .card .icon {
+  color: #49a8d8;
+  font-size: 50px;
+}
+
+.bg .card .price {
+  font-family: "Poppins";
+  font-size: 24px;
+  font-weight: 500;
+
+  text-align: center;
+}
+
+.bg .card .description {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 400;
+  color: #2A2A2A;
+  text-align: center;
+}
+
+.bg .card .features .name {
+  font-family: "Poppins";
+  font-size: 10px;
+  font-weight: 600;
+
+  text-align: center;
+}
+
+.bg .card .features .icon {
+  color: #49a8d8;
+  font-size: 20px;
+}
+
+.bg .card .choose-btn {
+  width: 200px;
+  height: 44px;
+
+  border-radius: 23.01px;
+
+  font-family: "Poppins";
+  font-size: 20px;
+  font-weight: 600;
+
+  text-align: center;
+
+  color: #ffffff;
+
+  background: #49a8d8;
+  border: none;
+}
+
+@media screen and (min-height: 800px) {
+  .bg {
+    height: 100vh;
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+
+  .bg .logo {
+    height: 60px;
+  }
+
+  .bg .screen {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .bg .screen .title {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .bg .screen .submit-btn {
+    width: 100%;
+  }
+}

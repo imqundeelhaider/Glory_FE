@@ -1,0 +1,15 @@
+.left-header .admin-name {
+  font-family: "Poppins";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.4px;
+  color: #ffffff;
+  margin-bottom: 0;
+}
+.left-header .dashboard-heading {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19.6px;
+  color: #ffffff;
+}

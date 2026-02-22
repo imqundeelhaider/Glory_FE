@@ -1,0 +1,57 @@
+.total-deals {
+  background: #FFFFFF;
+  border-radius: 15px;
+  box-shadow:  0 4px 4px 0 rgba(0, 0, 0, 0.19);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+.dashboard-title{
+  max-width: 300px;
+}
+.title {
+  font-family: "Poppins";
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+  color: #1E1E1E;
+  margin-bottom: 0;
+}
+.total-deals .total {
+  font-family: "Poppins";
+  font-size: 20px;
+  font-weight: 500;
+  color: #2D3748;
+}
+.total-deals .icon {
+  background: #2F9CEF;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 25px;
+  border-radius: 12px;
+}
+.total-deals .side-icon {
+  color: #565554;
+  font-size: 25px;
+}
+.total-deals .percent {
+  font-family: "Poppins";
+  font-size: 16px;
+  font-weight: 700;
+  text-align: right;
+  color: #9EC045;
+}
+.dashboard-btn{
+  border-radius: 50px;
+  width: 177px;
+  height: 38px;
+  background: #000000;
+  border: none;
+  color: white;
+  font-family: "Poppins";
+}

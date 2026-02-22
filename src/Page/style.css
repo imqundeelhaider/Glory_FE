@@ -1,0 +1,104 @@
+.stepper-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+  
+  .stepper-list {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .stepper-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    flex: 1;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .step-circle {
+    background-color: gray;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    font-weight: 500;
+    cursor: pointer;
+    
+  }
+  
+  .step-label {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+
+  }
+  
+  .step-line {
+    position: absolute;
+    top: 15px;
+    right: -50%;
+    height: 2px;
+    width: 100%;
+    background-color: gray;
+    z-index: 1;
+  }
+  
+  .stepper-item.completed .step-circle {
+    background-color: #4ade80; /* green */
+    /* cursor: pointer; */
+  }
+  
+  .stepper-item.active .step-circle {
+    background-color: #000000;
+    /* cursor: pointer; */
+
+  }
+  
+  .stepper-item.completed .step-line {
+    background-color: #4ade80;
+  }
+  
+  .checkmark {
+    font-size: 16px;
+  }
+  
+  .dropzone-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+    border: 2px dashed #ced4da;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dropzone:hover .dropzone-placeholder {
+    background-color: #e9ecef;
+  }
+  .error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  .btn-primary{
+    background-color: black !important; /* Ensures the background is black */
+    color: white !important; /* Ensures the text is white */
+    border: none !important; /* Removes border */
+  }
