@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes, Navigate } from "react-router-dom";
 import Layout from "../Layout/layout";
 import { routes, authRoutes } from "../Data/Routes";
 import Loader from "../Components/Loader";
-import PrivateRoute from "./PrivateRoute";
+// import PrivateRoute from "./PrivateRoute";
 
 const Index = () => {
   const [loading, setLoading] = useState(true);
@@ -22,9 +22,9 @@ const Index = () => {
         <Route path='/' element={loading ? <Loader /> : <Layout />}>
           <Route index element={<Navigate to='/login' />} />
           <Route>
-          {routes.map((route) => (
-            <Route key={route.path} path={route.path} element={route.element} />
-          ))}
+            {routes.map((route) => (
+              <Route key={route.path} path={route.path} element={route.element} />
+            ))}
           </Route>
         </Route>
 

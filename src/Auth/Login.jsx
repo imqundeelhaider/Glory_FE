@@ -1,11 +1,8 @@
 import React, { useState, useEffect } from "react";
 import "./auth.css";
 import logo from "../Assets/Images/glory.svg";
-import { MdOutlineMailOutline } from "react-icons/md";
-import { BiLock } from "react-icons/bi";
 import { Link, useNavigate } from "react-router-dom";
 import { Form } from "react-bootstrap";
-import { GoEyeClosed } from "react-icons/go";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { login } from "../Data/Auth";
@@ -15,7 +12,6 @@ import { API_URL } from "../config";
 const Login = () => {
   const navigate = useNavigate();
   const [show, setShow] = useState(false);
-  const [validInputs, setValidInputs] = useState(false);
   const [error, setError] = useState("");
 
   // Check if the user is already logged in on component mount
@@ -43,7 +39,7 @@ const Login = () => {
     validationSchema: validationSchema,
     onSubmit: async (values) => {
       setError("");
-      
+
       const payload = {
         email: values.email,
         password: values.password,
@@ -71,18 +67,17 @@ const Login = () => {
           <div className="d-flex justify-content-center">
             <img src={logo} className="logo" alt="Logo" />
           </div>
-          
+
           <Form onSubmit={formik.handleSubmit} className={`d-flex flex-column gap-4 mt-4`}>
             {error && <div className="alert alert-danger">{error}</div>}
             <div className={`d-flex flex-column gap-3`}>
               {form.inputFields.map((field) => (
                 <div key={field.name}>
                   <div
-                    className={`form-control d-flex gap-3 rounded-4 py-2 ${
-                      formik.touched[field.name] && formik.errors[field.name]
+                    className={`form-control d-flex gap-3 rounded-4 py-2 ${formik.touched[field.name] && formik.errors[field.name]
                         ? "border border-danger"
                         : ""
-                    }`}
+                      }`}
                   >
                     <span>{field.icon}</span>
                     <input
@@ -111,9 +106,6 @@ const Login = () => {
                 {form.forgotLink.name}
               </Link>
             </div>
-            {validInputs && (
-              <span className="text-danger">Invalid email or password</span>
-            )}
             <div className="d-flex flex-column gap-3">
               <button
                 type="submit"

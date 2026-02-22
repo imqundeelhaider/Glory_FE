@@ -1,10 +1,10 @@
-import React, { Fragment } from "react";
+import React from "react";
 import { Container } from "react-bootstrap";
 
 const Payments = () => {
   return (
     // <Fragment>
-      <Container>Payments</Container>
+    <Container>Payments</Container>
     // </Fragment>
   );
 };

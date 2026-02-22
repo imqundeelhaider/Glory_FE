@@ -5,14 +5,13 @@ import { useNavigate } from "react-router-dom";
 
 
 const PaymentDetails = () => {
-  const navigate = useNavigate();
-  
 
-  
+
+
   return (
     <div className="bg full-height">
       <img src={logo} className="logo" alt="" />
-      
+
     </div>
   );
 };

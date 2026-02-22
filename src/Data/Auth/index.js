@@ -2,7 +2,6 @@ import { BiLock } from "react-icons/bi";
 import { GiCycle } from "react-icons/gi";
 import { GoEyeClosed } from "react-icons/go";
 import { HiMiniHandThumbUp } from "react-icons/hi2";
-import { LiaKeySolid } from "react-icons/lia";
 import { MdOutlineMailOutline } from "react-icons/md";
 import { TiTick } from "react-icons/ti";
 
@@ -201,7 +200,7 @@ export const subscription = [
     plans: [
       {
         title: "Start-Up",
-        icon: <GiCycle/>,
+        icon: <GiCycle />,
         price: "Free",
         description: "ENJOY ALL THESE FEATURES !",
         features: [
@@ -218,14 +217,14 @@ export const subscription = [
             name: "Limited Access",
           },
         ],
-        button : {
-          name : "Choose Plan",
-          path : "/paymentDetails"
+        button: {
+          name: "Choose Plan",
+          path: "/paymentDetails"
         }
       },
       {
         title: "PRO",
-        icon: <GiCycle/>,
+        icon: <GiCycle />,
         price: "49$",
         description: "EVERYTHING IN FREE, PLUS !",
         features: [
@@ -242,14 +241,14 @@ export const subscription = [
             name: "1 Year Access",
           },
         ],
-        button : {
-          name : "Choose Plan",
-          path : "/paymentDetails"
+        button: {
+          name: "Choose Plan",
+          path: "/paymentDetails"
         }
       },
       {
         title: "Enterprise",
-        icon: <GiCycle/>,
+        icon: <GiCycle />,
         price: "110$",
         description: "EVERYTHING IN PRO PLUS !",
         features: [
@@ -266,9 +265,9 @@ export const subscription = [
             name: "1 Year Access",
           },
         ],
-        button : {
-          name : "Choose Plan",
-          path : "/paymentDetails"
+        button: {
+          name: "Choose Plan",
+          path: "/paymentDetails"
         }
       },
     ],
